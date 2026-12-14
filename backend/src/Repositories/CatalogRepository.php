@@ -23,7 +23,12 @@ final class CatalogRepository
     }
     public function detalle(int $periodo): array
     {
-        $data = ['encuentros' => $this->encuentros($periodo), 'aulas' => $this->aulas()];
+        $q = $this->db->prepare('SELECT * FROM periodos_academicos WHERE id=?');
+        $q->execute([$periodo]);
+        $p = $q->fetch();
+        if (!$p)
+            throw new \InvalidArgumentException('Período inexistente');
+        $data = ['periodo' => $p, 'encuentros' => $this->encuentros($periodo), 'aulas' => $this->aulas()];
         foreach (['encuentro_franjas', 'encuentro_docentes', 'encuentro_equipamientos'] as $table) {
             $q = $this->db->prepare("SELECT x.* FROM $table x JOIN encuentros e ON e.id=x.encuentro_id JOIN solicitudes s ON s.id=e.solicitud_id WHERE s.periodo_id=?");
             $q->execute([$periodo]);
