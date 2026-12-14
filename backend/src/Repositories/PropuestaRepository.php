@@ -8,7 +8,7 @@ final class PropuestaRepository
     public function __construct(private PDO $db)
     {
     }
-    public function generar(int $periodo): array
+    public function generar(int $periodo, int $uid): array
     {
         $this->db->beginTransaction();
         try {
@@ -18,12 +18,14 @@ final class PropuestaRepository
             if ($estado !== 'abierto')
                 throw new \InvalidArgumentException('Período inexistente o no abierto');
             $r = (new AsignacionService())->generar((new CatalogRepository($this->db))->detalle($periodo));
+            $q = $this->db->prepare("INSERT INTO historial_asignaciones(asignacion_id,usuario_id,operacion,detalle) SELECT a.id,?,'recalcular',JSON_OBJECT('anterior','propuesta','nuevo','reemplazada') FROM asignaciones a JOIN propuestas p ON p.id=a.propuesta_id WHERE p.periodo_id=? AND a.estado='propuesta'");
+            $q->execute([$uid, $periodo]);
             $q = $this->db->prepare("UPDATE asignaciones a JOIN propuestas p ON p.id=a.propuesta_id SET a.estado='reemplazada' WHERE p.periodo_id=? AND a.estado='propuesta'");
             $q->execute([$periodo]);
             $q = $this->db->prepare("UPDATE propuestas SET estado='reemplazada' WHERE periodo_id=? AND estado='generada'");
             $q->execute([$periodo]);
-            $q = $this->db->prepare('INSERT INTO propuestas(periodo_id,parametros) VALUES (?,?)');
-            $q->execute([$periodo, json_encode(['algoritmo' => 'greedy-v1', 'pesos' => [.4, .3, .2, .1], 'umbral_grande' => 60], JSON_THROW_ON_ERROR)]);
+            $q = $this->db->prepare('INSERT INTO propuestas(periodo_id,usuario_id,parametros) VALUES (?,?,?)');
+            $q->execute([$periodo, $uid, json_encode(['algoritmo' => 'greedy-v1', 'pesos' => [.4, .3, .2, .1], 'umbral_grande' => 60], JSON_THROW_ON_ERROR)]);
             $id = (int) $this->db->lastInsertId();
             $q = $this->db->prepare('INSERT INTO asignaciones(propuesta_id,encuentro_id,aula_id,dia,inicio,fin,puntuacion) VALUES (?,?,?,?,?,?,?)');
             foreach ($r['asignaciones'] as $a)
