@@ -39,12 +39,29 @@ try {
         respond(200, ['success' => true, 'data' => ['database' => 'ok']]);
         return;
     }
+    if ($route === 'validar') {
+        $ids = [];
+        foreach (['encuentro', 'aula', 'dia'] as $key) {
+            $ids[$key] = filter_var($_GET[$key] ?? null, FILTER_VALIDATE_INT, ['options' => ['min_range' => 1]]);
+            if ($ids[$key] === false)
+                throw new InvalidArgumentException('Parámetro inválido: ' . $key);
+        }
+        foreach (['inicio', 'fin'] as $key)
+            if (!is_string($_GET[$key] ?? null))
+                throw new InvalidArgumentException('Falta horario');
+        $ctx = (new CatalogRepository($db))->detalle($periodo);
+        $data = (new App\Services\RestriccionService())->validar($ctx, $ids['encuentro'], $ids['aula'], $ids['dia'], $_GET['inicio'], $_GET['fin']);
+        respond(200, ['success' => true, 'data' => $data]);
+        return;
+    }
     $data = (new CatalogController(new CatalogRepository($db)))->handle($route, $periodo);
     if ($data === null) {
         respond(404, ['success' => false, 'error' => 'Ruta inexistente']);
         return;
     }
     respond(200, ['success' => true, 'data' => $data]);
+} catch (InvalidArgumentException $e) {
+    respond(400, ['success' => false, 'error' => $e->getMessage()]);
 } catch (Throwable $e) {
     error_log($e->getMessage());
     respond(500, ['success' => false, 'error' => 'Error interno; revisar registro de PHP']);
