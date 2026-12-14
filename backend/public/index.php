@@ -22,8 +22,8 @@ try {
         respond(403, ['success' => false, 'error' => 'API de desarrollo local']);
         return;
     }
-    if (($_SERVER['REQUEST_METHOD'] ?? '') !== 'GET') {
-        header('Allow: GET');
+    if (($_SERVER['REQUEST_METHOD'] ?? '') !== (($_GET['route'] ?? '') === 'generar' ? 'POST' : 'GET')) {
+        header('Allow: ' . (($_GET['route'] ?? '') === 'generar' ? 'POST' : 'GET'));
         respond(405, ['success' => false, 'error' => 'Método no permitido']);
         return;
     }
@@ -37,6 +37,18 @@ try {
     if ($route === 'health') {
         $db->query('SELECT 1');
         respond(200, ['success' => true, 'data' => ['database' => 'ok']]);
+        return;
+    }
+    if ($route === 'generar') {
+        if (($_SERVER['HTTP_X_AULERO_DEV'] ?? '') !== '1') {
+            respond(403, ['success' => false, 'error' => 'Falta cabecera de desarrollo']);
+            return;
+        }
+        respond(201, ['success' => true, 'data' => (new App\Repositories\PropuestaRepository($db))->generar($periodo)]);
+        return;
+    }
+    if ($route === 'propuestas') {
+        respond(200, ['success' => true, 'data' => (new App\Repositories\PropuestaRepository($db))->consultar($periodo)]);
         return;
     }
     if ($route === 'validar') {
