@@ -1,0 +1,27 @@
+<?php
+require __DIR__ . '/restricciones.php';
+require __DIR__ . '/../src/Services/EvaluacionService.php';
+require __DIR__ . '/../src/Services/AsignacionService.php';
+$m = new App\Services\AsignacionService();
+$r = $m->generar($c);
+check('motor: asignación válida', $r['asignadas'] === 1 && $r['pendientes'] === 1);
+check('motor: determinismo', $r === $m->generar($c));
+$x = $c;
+$x['aulas'][0]['capacidad'] = 29;
+check('motor: capacidad', $m->generar($x)['asignadas'] === 0);
+$x = $c;
+$x['encuentro_franjas'][] = $x['encuentro_franjas'][0];
+check('motor: sin duplicar candidatos', $m->generar($x) === $r);
+$x = $c;
+$x['encuentro_franjas'][] = array_replace($x['encuentro_franjas'][0], ['encuentro_id' => 2]);
+$r = $m->generar($x);
+check('motor: dos encuentros sin conflicto', $r['asignadas'] === 2 && $r['asignaciones'][0]['fin'] <= $r['asignaciones'][1]['inicio']);
+$x['compromisos'] = [$r['asignaciones'][0]];
+$r = $m->generar($x);
+check('motor: conserva aprobadas', $r['conservadas'] === 1 && $r['asignadas'] === 1 && $r['asignaciones'][0]['encuentro_id'] === 2);
+$x = $c;
+$x['encuentros'][0]['modalidad'] = 'fijo';
+check('motor: fijo incompatible', $m->generar($x)['asignadas'] === 0);
+$ev = new App\Services\EvaluacionService();
+$r = $ev->evaluar($e, $a, ['dia' => 1, 'inicio' => '08:00'], []);
+check('motor: ponderación neutral', abs($r['puntuacion'] - .55) < .000001);
