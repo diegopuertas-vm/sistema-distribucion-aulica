@@ -1,0 +1,69 @@
+$line: #dce2eb;
+.login {
+	max-width: 440px;
+	margin: 32px auto;
+	padding: 32px;
+}
+.metrics {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+	gap: 16px;
+}
+.metric {
+	padding: 20px;
+}
+pre {
+	white-space: pre-wrap;
+	overflow-wrap: anywhere;
+	max-width: 480px;
+}
+.week-scroll {
+	overflow: auto;
+}
+.week {
+	min-width: 900px;
+	display: grid;
+	grid-template-columns: 65px repeat(5, minmax(150px, 1fr));
+}
+.week-head {
+	padding: 12px;
+	background: #354393;
+	color: white;
+	font-weight: 600;
+	text-align: center;
+}
+.hours div {
+	height: 32px;
+	font-size: 12px;
+	text-align: center;
+	border-bottom: 1px solid $line;
+}
+.day {
+	position: relative;
+	height: 896px;
+	border-left: 1px solid $line;
+	background: repeating-linear-gradient(
+		to bottom,
+		transparent 0,
+		transparent 31px,
+		$line 31px,
+		$line 32px
+	);
+}
+.class-event {
+	position: absolute;
+	left: 3px;
+	right: 3px;
+	background: #e0eaf8;
+	border-left: 4px solid #354393;
+	border-radius: 4px;
+	padding: 4px;
+	overflow: auto;
+	font-size: 12px;
+	line-height: 1.2;
+	small {
+		display: block;
+		font-size: 11px;
+		margin-top: 2px;
+	}
+}
