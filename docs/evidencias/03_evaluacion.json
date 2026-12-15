@@ -1,0 +1,2262 @@
+{
+    "fecha": "2026-12-15T01:55:49+01:00",
+    "php": "8.2.12",
+    "periodo": 1,
+    "estado_periodo": "publicado",
+    "contexto_sha256": "813a26f0546f372a6f9c12f8bb7f9cd78c63f66c5593500184cc28b1f2fae91d",
+    "total_encuentros": 22,
+    "vigentes": 22,
+    "vigentes_unicos": 22,
+    "conflictos_vigentes": [],
+    "simulacion_sin_bloqueos": {
+        "asignadas": 22,
+        "pendientes": 0,
+        "cobertura_pct": 100,
+        "ocupacion_ponderada_pct": 73.5195530726257,
+        "minutos_aula_asignados": 2640,
+        "puntuacion_media": 0.8527976818181819,
+        "determinista": true,
+        "tiempos_ms": [
+            45.0258,
+            45.8015,
+            46.4619,
+            46.8936,
+            47.1747,
+            47.2603,
+            48.7481,
+            51.254,
+            51.6706,
+            52.5408
+        ],
+        "mediana_ms": 47.2175,
+        "conflictos": [],
+        "alternativas_evaluadas": 1616,
+        "resultados": [
+            {
+                "encuentro_id": 3,
+                "estado": "asignado",
+                "detalle": {
+                    "evaluadas": 8,
+                    "validas": 1,
+                    "conflictos": {
+                        "RN-07": 7,
+                        "RN-06": 7
+                    },
+                    "seleccion": {
+                        "encuentro_id": 3,
+                        "aula_id": 5,
+                        "dia": 3,
+                        "inicio": "08:00",
+                        "fin": "10:00",
+                        "puntuacion": 0.631429,
+                        "criterios": [
+                            0.5,
+                            1,
+                            0.6571428571428571,
+                            0
+                        ]
+                    },
+                    "alternativas": [],
+                    "nota": "Alternativas v├ílidas al momento de evaluar; requieren revalidaci├│n."
+                }
+            },
+            {
+                "encuentro_id": 21,
+                "estado": "asignado",
+                "detalle": {
+                    "evaluadas": 8,
+                    "validas": 2,
+                    "conflictos": {
+                        "RN-07": 6,
+                        "RN-06": 6
+                    },
+                    "seleccion": {
+                        "encuentro_id": 21,
+                        "aula_id": 3,
+                        "dia": 1,
+                        "inicio": "08:00",
+                        "fin": "10:00",
+                        "puntuacion": 0.72,
+                        "criterios": [
+                            0.5,
+                            1,
+                            0.6,
+                            1
+                        ]
+                    },
+                    "alternativas": [
+                        {
+                            "encuentro_id": 21,
+                            "aula_id": 8,
+                            "dia": 1,
+                            "inicio": "08:00",
+                            "fin": "10:00",
+                            "puntuacion": 0.64,
+                            "criterios": [
+                                0.5,
+                                1,
+                                0.7,
+                                0
+                            ]
+                        }
+                    ],
+                    "nota": "Alternativas v├ílidas al momento de evaluar; requieren revalidaci├│n."
+                }
+            },
+            {
+                "encuentro_id": 15,
+                "estado": "asignado",
+                "detalle": {
+                    "evaluadas": 8,
+                    "validas": 1,
+                    "conflictos": {
+                        "RN-07": 7,
+                        "RN-06": 7
+                    },
+                    "seleccion": {
+                        "encuentro_id": 15,
+                        "aula_id": 5,
+                        "dia": 5,
+                        "inicio": "08:00",
+                        "fin": "10:00",
+                        "puntuacion": 0.814286,
+                        "criterios": [
+                            1,
+                            1,
+                            0.5714285714285714,
+                            0
+                        ]
+                    },
+                    "alternativas": [],
+                    "nota": "Alternativas v├ílidas al momento de evaluar; requieren revalidaci├│n."
+                }
+            },
+            {
+                "encuentro_id": 13,
+                "estado": "asignado",
+                "detalle": {
+                    "evaluadas": 104,
+                    "validas": 13,
+                    "conflictos": {
+                        "RN-07": 78,
+                        "RN-06": 78,
+                        "RN-01": 26
+                    },
+                    "seleccion": {
+                        "encuentro_id": 13,
+                        "aula_id": 3,
+                        "dia": 3,
+                        "inicio": "10:00",
+                        "fin": "12:00",
+                        "puntuacion": 0.988571,
+                        "criterios": [
+                            1,
+                            1,
+                            0.9428571428571428,
+                            1
+                        ]
+                    },
+                    "alternativas": [
+                        {
+                            "encuentro_id": 13,
+                            "aula_id": 3,
+                            "dia": 3,
+                            "inicio": "10:30",
+                            "fin": "12:30",
+                            "puntuacion": 0.977857,
+                            "criterios": [
+                                1,
+                                0.9642857142857143,
+                                0.9428571428571428,
+                                1
+                            ]
+                        },
+                        {
+                            "encuentro_id": 13,
+                            "aula_id": 3,
+                            "dia": 3,
+                            "inicio": "11:00",
+                            "fin": "13:00",
+                            "puntuacion": 0.967143,
+                            "criterios": [
+                                1,
+                                0.9285714285714286,
+                                0.9428571428571428,
+                                1
+                            ]
+                        },
+                        {
+                            "encuentro_id": 13,
+                            "aula_id": 3,
+                            "dia": 3,
+                            "inicio": "11:30",
+                            "fin": "13:30",
+                            "puntuacion": 0.956429,
+                            "criterios": [
+                                1,
+                                0.8928571428571429,
+                                0.9428571428571428,
+                                1
+                            ]
+                        },
+                        {
+                            "encuentro_id": 13,
+                            "aula_id": 3,
+                            "dia": 3,
+                            "inicio": "12:00",
+                            "fin": "14:00",
+                            "puntuacion": 0.945714,
+                            "criterios": [
+                                1,
+                                0.8571428571428572,
+                                0.9428571428571428,
+                                1
+                            ]
+                        },
+                        {
+                            "encuentro_id": 13,
+                            "aula_id": 3,
+                            "dia": 3,
+                            "inicio": "12:30",
+                            "fin": "14:30",
+                            "puntuacion": 0.935,
+                            "criterios": [
+                                1,
+                                0.8214285714285714,
+                                0.9428571428571428,
+                                1
+                            ]
+                        }
+                    ],
+                    "nota": "Alternativas v├ílidas al momento de evaluar; requieren revalidaci├│n."
+                }
+            },
+            {
+                "encuentro_id": 10,
+                "estado": "asignado",
+                "detalle": {
+                    "evaluadas": 104,
+                    "validas": 13,
+                    "conflictos": {
+                        "RN-07": 91,
+                        "RN-06": 91
+                    },
+                    "seleccion": {
+                        "encuentro_id": 10,
+                        "aula_id": 5,
+                        "dia": 5,
+                        "inicio": "10:00",
+                        "fin": "12:00",
+                        "puntuacion": 0.671429,
+                        "criterios": [
+                            0.5,
+                            1,
+                            0.8571428571428571,
+                            0
+                        ]
+                    },
+                    "alternativas": [
+                        {
+                            "encuentro_id": 10,
+                            "aula_id": 5,
+                            "dia": 5,
+                            "inicio": "10:30",
+                            "fin": "12:30",
+                            "puntuacion": 0.660714,
+                            "criterios": [
+                                0.5,
+                                0.9642857142857143,
+                                0.8571428571428571,
+                                0
+                            ]
+                        },
+                        {
+                            "encuentro_id": 10,
+                            "aula_id": 5,
+                            "dia": 5,
+                            "inicio": "11:00",
+                            "fin": "13:00",
+                            "puntuacion": 0.65,
+                            "criterios": [
+                                0.5,
+                                0.9285714285714286,
+                                0.8571428571428571,
+                                0
+                            ]
+                        },
+                        {
+                            "encuentro_id": 10,
+                            "aula_id": 5,
+                            "dia": 5,
+                            "inicio": "11:30",
+                            "fin": "13:30",
+                            "puntuacion": 0.639286,
+                            "criterios": [
+                                0.5,
+                                0.8928571428571429,
+                                0.8571428571428571,
+                                0
+                            ]
+                        },
+                        {
+                            "encuentro_id": 10,
+                            "aula_id": 5,
+                            "dia": 5,
+                            "inicio": "12:00",
+                            "fin": "14:00",
+                            "puntuacion": 0.628571,
+                            "criterios": [
+                                0.5,
+                                0.8571428571428572,
+                                0.8571428571428571,
+                                0
+                            ]
+                        },
+                        {
+                            "encuentro_id": 10,
+                            "aula_id": 5,
+                            "dia": 5,
+                            "inicio": "12:30",
+                            "fin": "14:30",
+                            "puntuacion": 0.617857,
+                            "criterios": [
+                                0.5,
+                                0.8214285714285714,
+                                0.8571428571428571,
+                                0
+                            ]
+                        }
+                    ],
+                    "nota": "Alternativas v├ílidas al momento de evaluar; requieren revalidaci├│n."
+                }
+            },
+            {
+                "encuentro_id": 7,
+                "estado": "asignado",
+                "detalle": {
+                    "evaluadas": 104,
+                    "validas": 26,
+                    "conflictos": {
+                        "RN-07": 78,
+                        "RN-06": 78
+                    },
+                    "seleccion": {
+                        "encuentro_id": 7,
+                        "aula_id": 3,
+                        "dia": 2,
+                        "inicio": "10:00",
+                        "fin": "12:00",
+                        "puntuacion": 0.954286,
+                        "criterios": [
+                            1,
+                            1,
+                            0.7714285714285715,
+                            1
+                        ]
+                    },
+                    "alternativas": [
+                        {
+                            "encuentro_id": 7,
+                            "aula_id": 3,
+                            "dia": 2,
+                            "inicio": "10:30",
+                            "fin": "12:30",
+                            "puntuacion": 0.943571,
+                            "criterios": [
+                                1,
+                                0.9642857142857143,
+                                0.7714285714285715,
+                                1
+                            ]
+                        },
+                        {
+                            "encuentro_id": 7,
+                            "aula_id": 3,
+                            "dia": 2,
+                            "inicio": "11:00",
+                            "fin": "13:00",
+                            "puntuacion": 0.932857,
+                            "criterios": [
+                                1,
+                                0.9285714285714286,
+                                0.7714285714285715,
+                                1
+                            ]
+                        },
+                        {
+                            "encuentro_id": 7,
+                            "aula_id": 3,
+                            "dia": 2,
+                            "inicio": "11:30",
+                            "fin": "13:30",
+                            "puntuacion": 0.922143,
+                            "criterios": [
+                                1,
+                                0.8928571428571429,
+                                0.7714285714285715,
+                                1
+                            ]
+                        },
+                        {
+                            "encuentro_id": 7,
+                            "aula_id": 3,
+                            "dia": 2,
+                            "inicio": "12:00",
+                            "fin": "14:00",
+                            "puntuacion": 0.911429,
+                            "criterios": [
+                                1,
+                                0.8571428571428572,
+                                0.7714285714285715,
+                                1
+                            ]
+                        },
+                        {
+                            "encuentro_id": 7,
+                            "aula_id": 3,
+                            "dia": 2,
+                            "inicio": "12:30",
+                            "fin": "14:30",
+                            "puntuacion": 0.900714,
+                            "criterios": [
+                                1,
+                                0.8214285714285714,
+                                0.7714285714285715,
+                                1
+                            ]
+                        }
+                    ],
+                    "nota": "Alternativas v├ílidas al momento de evaluar; requieren revalidaci├│n."
+                }
+            },
+            {
+                "encuentro_id": 1,
+                "estado": "asignado",
+                "detalle": {
+                    "evaluadas": 104,
+                    "validas": 26,
+                    "conflictos": {
+                        "RN-07": 78,
+                        "RN-06": 78
+                    },
+                    "seleccion": {
+                        "encuentro_id": 1,
+                        "aula_id": 3,
+                        "dia": 1,
+                        "inicio": "10:00",
+                        "fin": "12:00",
+                        "puntuacion": 0.92,
+                        "criterios": [
+                            1,
+                            1,
+                            0.6,
+                            1
+                        ]
+                    },
+                    "alternativas": [
+                        {
+                            "encuentro_id": 1,
+                            "aula_id": 3,
+                            "dia": 1,
+                            "inicio": "10:30",
+                            "fin": "12:30",
+                            "puntuacion": 0.909286,
+                            "criterios": [
+                                1,
+                                0.9642857142857143,
+                                0.6,
+                                1
+                            ]
+                        },
+                        {
+                            "encuentro_id": 1,
+                            "aula_id": 3,
+                            "dia": 1,
+                            "inicio": "11:00",
+                            "fin": "13:00",
+                            "puntuacion": 0.898571,
+                            "criterios": [
+                                1,
+                                0.9285714285714286,
+                                0.6,
+                                1
+                            ]
+                        },
+                        {
+                            "encuentro_id": 1,
+                            "aula_id": 3,
+                            "dia": 1,
+                            "inicio": "11:30",
+                            "fin": "13:30",
+                            "puntuacion": 0.887857,
+                            "criterios": [
+                                1,
+                                0.8928571428571429,
+                                0.6,
+                                1
+                            ]
+                        },
+                        {
+                            "encuentro_id": 1,
+                            "aula_id": 3,
+                            "dia": 1,
+                            "inicio": "12:00",
+                            "fin": "14:00",
+                            "puntuacion": 0.877143,
+                            "criterios": [
+                                1,
+                                0.8571428571428572,
+                                0.6,
+                                1
+                            ]
+                        },
+                        {
+                            "encuentro_id": 1,
+                            "aula_id": 3,
+                            "dia": 1,
+                            "inicio": "12:30",
+                            "fin": "14:30",
+                            "puntuacion": 0.866429,
+                            "criterios": [
+                                1,
+                                0.8214285714285714,
+                                0.6,
+                                1
+                            ]
+                        }
+                    ],
+                    "nota": "Alternativas v├ílidas al momento de evaluar; requieren revalidaci├│n."
+                }
+            },
+            {
+                "encuentro_id": 20,
+                "estado": "asignado",
+                "detalle": {
+                    "evaluadas": 104,
+                    "validas": 13,
+                    "conflictos": {
+                        "RN-01": 91,
+                        "RN-07": 39,
+                        "RN-02": 4
+                    },
+                    "seleccion": {
+                        "encuentro_id": 20,
+                        "aula_id": 2,
+                        "dia": 5,
+                        "inicio": "10:00",
+                        "fin": "12:00",
+                        "puntuacion": 0.7875,
+                        "criterios": [
+                            0.5,
+                            1,
+                            0.9375,
+                            1
+                        ]
+                    },
+                    "alternativas": [
+                        {
+                            "encuentro_id": 20,
+                            "aula_id": 2,
+                            "dia": 5,
+                            "inicio": "10:30",
+                            "fin": "12:30",
+                            "puntuacion": 0.776786,
+                            "criterios": [
+                                0.5,
+                                0.9642857142857143,
+                                0.9375,
+                                1
+                            ]
+                        },
+                        {
+                            "encuentro_id": 20,
+                            "aula_id": 2,
+                            "dia": 5,
+                            "inicio": "11:00",
+                            "fin": "13:00",
+                            "puntuacion": 0.766071,
+                            "criterios": [
+                                0.5,
+                                0.9285714285714286,
+                                0.9375,
+                                1
+                            ]
+                        },
+                        {
+                            "encuentro_id": 20,
+                            "aula_id": 2,
+                            "dia": 5,
+                            "inicio": "11:30",
+                            "fin": "13:30",
+                            "puntuacion": 0.755357,
+                            "criterios": [
+                                0.5,
+                                0.8928571428571429,
+                                0.9375,
+                                1
+                            ]
+                        },
+                        {
+                            "encuentro_id": 20,
+                            "aula_id": 2,
+                            "dia": 5,
+                            "inicio": "12:00",
+                            "fin": "14:00",
+                            "puntuacion": 0.744643,
+                            "criterios": [
+                                0.5,
+                                0.8571428571428572,
+                                0.9375,
+                                1
+                            ]
+                        },
+                        {
+                            "encuentro_id": 20,
+                            "aula_id": 2,
+                            "dia": 5,
+                            "inicio": "12:30",
+                            "fin": "14:30",
+                            "puntuacion": 0.733929,
+                            "criterios": [
+                                0.5,
+                                0.8214285714285714,
+                                0.9375,
+                                1
+                            ]
+                        }
+                    ],
+                    "nota": "Alternativas v├ílidas al momento de evaluar; requieren revalidaci├│n."
+                }
+            },
+            {
+                "encuentro_id": 5,
+                "estado": "asignado",
+                "detalle": {
+                    "evaluadas": 104,
+                    "validas": 9,
+                    "conflictos": {
+                        "RN-01": 91,
+                        "RN-02": 8,
+                        "RN-07": 39
+                    },
+                    "seleccion": {
+                        "encuentro_id": 5,
+                        "aula_id": 2,
+                        "dia": 5,
+                        "inicio": "12:00",
+                        "fin": "14:00",
+                        "puntuacion": 0.732143,
+                        "criterios": [
+                            0.5,
+                            0.8571428571428572,
+                            0.875,
+                            1
+                        ]
+                    },
+                    "alternativas": [
+                        {
+                            "encuentro_id": 5,
+                            "aula_id": 2,
+                            "dia": 5,
+                            "inicio": "12:30",
+                            "fin": "14:30",
+                            "puntuacion": 0.721429,
+                            "criterios": [
+                                0.5,
+                                0.8214285714285714,
+                                0.875,
+                                1
+                            ]
+                        },
+                        {
+                            "encuentro_id": 5,
+                            "aula_id": 2,
+                            "dia": 5,
+                            "inicio": "13:00",
+                            "fin": "15:00",
+                            "puntuacion": 0.710714,
+                            "criterios": [
+                                0.5,
+                                0.7857142857142857,
+                                0.875,
+                                1
+                            ]
+                        },
+                        {
+                            "encuentro_id": 5,
+                            "aula_id": 2,
+                            "dia": 5,
+                            "inicio": "13:30",
+                            "fin": "15:30",
+                            "puntuacion": 0.7,
+                            "criterios": [
+                                0.5,
+                                0.75,
+                                0.875,
+                                1
+                            ]
+                        },
+                        {
+                            "encuentro_id": 5,
+                            "aula_id": 2,
+                            "dia": 5,
+                            "inicio": "14:00",
+                            "fin": "16:00",
+                            "puntuacion": 0.689286,
+                            "criterios": [
+                                0.5,
+                                0.7142857142857143,
+                                0.875,
+                                1
+                            ]
+                        },
+                        {
+                            "encuentro_id": 5,
+                            "aula_id": 2,
+                            "dia": 5,
+                            "inicio": "14:30",
+                            "fin": "16:30",
+                            "puntuacion": 0.678571,
+                            "criterios": [
+                                0.5,
+                                0.6785714285714286,
+                                0.875,
+                                1
+                            ]
+                        }
+                    ],
+                    "nota": "Alternativas v├ílidas al momento de evaluar; requieren revalidaci├│n."
+                }
+            },
+            {
+                "encuentro_id": 9,
+                "estado": "asignado",
+                "detalle": {
+                    "evaluadas": 8,
+                    "validas": 5,
+                    "conflictos": {
+                        "RN-07": 3
+                    },
+                    "seleccion": {
+                        "encuentro_id": 9,
+                        "aula_id": 4,
+                        "dia": 4,
+                        "inicio": "08:00",
+                        "fin": "10:00",
+                        "puntuacion": 0.893333,
+                        "criterios": [
+                            1,
+                            1,
+                            0.9666666666666667,
+                            0
+                        ]
+                    },
+                    "alternativas": [
+                        {
+                            "encuentro_id": 9,
+                            "aula_id": 6,
+                            "dia": 4,
+                            "inicio": "08:00",
+                            "fin": "10:00",
+                            "puntuacion": 0.796667,
+                            "criterios": [
+                                1,
+                                1,
+                                0.48333333333333334,
+                                0
+                            ]
+                        },
+                        {
+                            "encuentro_id": 9,
+                            "aula_id": 1,
+                            "dia": 4,
+                            "inicio": "08:00",
+                            "fin": "10:00",
+                            "puntuacion": 0.545,
+                            "criterios": [
+                                0,
+                                1,
+                                0.725,
+                                1
+                            ]
+                        },
+                        {
+                            "encuentro_id": 9,
+                            "aula_id": 2,
+                            "dia": 4,
+                            "inicio": "08:00",
+                            "fin": "10:00",
+                            "puntuacion": 0.4725,
+                            "criterios": [
+                                0,
+                                1,
+                                0.3625,
+                                1
+                            ]
+                        },
+                        {
+                            "encuentro_id": 9,
+                            "aula_id": 7,
+                            "dia": 4,
+                            "inicio": "08:00",
+                            "fin": "10:00",
+                            "puntuacion": 0.428889,
+                            "criterios": [
+                                0,
+                                1,
+                                0.6444444444444445,
+                                0
+                            ]
+                        }
+                    ],
+                    "nota": "Alternativas v├ílidas al momento de evaluar; requieren revalidaci├│n."
+                }
+            },
+            {
+                "encuentro_id": 14,
+                "estado": "asignado",
+                "detalle": {
+                    "evaluadas": 104,
+                    "validas": 52,
+                    "conflictos": {
+                        "RN-07": 39,
+                        "RN-01": 26
+                    },
+                    "seleccion": {
+                        "encuentro_id": 14,
+                        "aula_id": 1,
+                        "dia": 4,
+                        "inicio": "10:00",
+                        "fin": "12:00",
+                        "puntuacion": 0.97,
+                        "criterios": [
+                            1,
+                            1,
+                            0.85,
+                            1
+                        ]
+                    },
+                    "alternativas": [
+                        {
+                            "encuentro_id": 14,
+                            "aula_id": 1,
+                            "dia": 4,
+                            "inicio": "10:30",
+                            "fin": "12:30",
+                            "puntuacion": 0.959286,
+                            "criterios": [
+                                1,
+                                0.9642857142857143,
+                                0.85,
+                                1
+                            ]
+                        },
+                        {
+                            "encuentro_id": 14,
+                            "aula_id": 1,
+                            "dia": 4,
+                            "inicio": "11:00",
+                            "fin": "13:00",
+                            "puntuacion": 0.948571,
+                            "criterios": [
+                                1,
+                                0.9285714285714286,
+                                0.85,
+                                1
+                            ]
+                        },
+                        {
+                            "encuentro_id": 14,
+                            "aula_id": 1,
+                            "dia": 4,
+                            "inicio": "11:30",
+                            "fin": "13:30",
+                            "puntuacion": 0.937857,
+                            "criterios": [
+                                1,
+                                0.8928571428571429,
+                                0.85,
+                                1
+                            ]
+                        },
+                        {
+                            "encuentro_id": 14,
+                            "aula_id": 1,
+                            "dia": 4,
+                            "inicio": "12:00",
+                            "fin": "14:00",
+                            "puntuacion": 0.927143,
+                            "criterios": [
+                                1,
+                                0.8571428571428572,
+                                0.85,
+                                1
+                            ]
+                        },
+                        {
+                            "encuentro_id": 14,
+                            "aula_id": 1,
+                            "dia": 4,
+                            "inicio": "12:30",
+                            "fin": "14:30",
+                            "puntuacion": 0.916429,
+                            "criterios": [
+                                1,
+                                0.8214285714285714,
+                                0.85,
+                                1
+                            ]
+                        }
+                    ],
+                    "nota": "Alternativas v├ílidas al momento de evaluar; requieren revalidaci├│n."
+                }
+            },
+            {
+                "encuentro_id": 11,
+                "estado": "asignado",
+                "detalle": {
+                    "evaluadas": 104,
+                    "validas": 52,
+                    "conflictos": {
+                        "RN-07": 39,
+                        "RN-02": 4,
+                        "RN-01": 26
+                    },
+                    "seleccion": {
+                        "encuentro_id": 11,
+                        "aula_id": 1,
+                        "dia": 1,
+                        "inicio": "10:00",
+                        "fin": "12:00",
+                        "puntuacion": 0.955,
+                        "criterios": [
+                            1,
+                            1,
+                            0.775,
+                            1
+                        ]
+                    },
+                    "alternativas": [
+                        {
+                            "encuentro_id": 11,
+                            "aula_id": 1,
+                            "dia": 1,
+                            "inicio": "10:30",
+                            "fin": "12:30",
+                            "puntuacion": 0.944286,
+                            "criterios": [
+                                1,
+                                0.9642857142857143,
+                                0.775,
+                                1
+                            ]
+                        },
+                        {
+                            "encuentro_id": 11,
+                            "aula_id": 1,
+                            "dia": 1,
+                            "inicio": "11:00",
+                            "fin": "13:00",
+                            "puntuacion": 0.933571,
+                            "criterios": [
+                                1,
+                                0.9285714285714286,
+                                0.775,
+                                1
+                            ]
+                        },
+                        {
+                            "encuentro_id": 11,
+                            "aula_id": 1,
+                            "dia": 1,
+                            "inicio": "11:30",
+                            "fin": "13:30",
+                            "puntuacion": 0.922857,
+                            "criterios": [
+                                1,
+                                0.8928571428571429,
+                                0.775,
+                                1
+                            ]
+                        },
+                        {
+                            "encuentro_id": 11,
+                            "aula_id": 1,
+                            "dia": 1,
+                            "inicio": "12:00",
+                            "fin": "14:00",
+                            "puntuacion": 0.912143,
+                            "criterios": [
+                                1,
+                                0.8571428571428572,
+                                0.775,
+                                1
+                            ]
+                        },
+                        {
+                            "encuentro_id": 11,
+                            "aula_id": 1,
+                            "dia": 1,
+                            "inicio": "12:30",
+                            "fin": "14:30",
+                            "puntuacion": 0.901429,
+                            "criterios": [
+                                1,
+                                0.8214285714285714,
+                                0.775,
+                                1
+                            ]
+                        }
+                    ],
+                    "nota": "Alternativas v├ílidas al momento de evaluar; requieren revalidaci├│n."
+                }
+            },
+            {
+                "encuentro_id": 8,
+                "estado": "asignado",
+                "detalle": {
+                    "evaluadas": 104,
+                    "validas": 65,
+                    "conflictos": {
+                        "RN-07": 39,
+                        "RN-02": 4
+                    },
+                    "seleccion": {
+                        "encuentro_id": 8,
+                        "aula_id": 1,
+                        "dia": 3,
+                        "inicio": "10:00",
+                        "fin": "12:00",
+                        "puntuacion": 0.94,
+                        "criterios": [
+                            1,
+                            1,
+                            0.7,
+                            1
+                        ]
+                    },
+                    "alternativas": [
+                        {
+                            "encuentro_id": 8,
+                            "aula_id": 1,
+                            "dia": 3,
+                            "inicio": "10:30",
+                            "fin": "12:30",
+                            "puntuacion": 0.929286,
+                            "criterios": [
+                                1,
+                                0.9642857142857143,
+                                0.7,
+                                1
+                            ]
+                        },
+                        {
+                            "encuentro_id": 8,
+                            "aula_id": 1,
+                            "dia": 3,
+                            "inicio": "11:00",
+                            "fin": "13:00",
+                            "puntuacion": 0.918571,
+                            "criterios": [
+                                1,
+                                0.9285714285714286,
+                                0.7,
+                                1
+                            ]
+                        },
+                        {
+                            "encuentro_id": 8,
+                            "aula_id": 1,
+                            "dia": 3,
+                            "inicio": "11:30",
+                            "fin": "13:30",
+                            "puntuacion": 0.907857,
+                            "criterios": [
+                                1,
+                                0.8928571428571429,
+                                0.7,
+                                1
+                            ]
+                        },
+                        {
+                            "encuentro_id": 8,
+                            "aula_id": 1,
+                            "dia": 3,
+                            "inicio": "12:00",
+                            "fin": "14:00",
+                            "puntuacion": 0.897143,
+                            "criterios": [
+                                1,
+                                0.8571428571428572,
+                                0.7,
+                                1
+                            ]
+                        },
+                        {
+                            "encuentro_id": 8,
+                            "aula_id": 1,
+                            "dia": 3,
+                            "inicio": "12:30",
+                            "fin": "14:30",
+                            "puntuacion": 0.886429,
+                            "criterios": [
+                                1,
+                                0.8214285714285714,
+                                0.7,
+                                1
+                            ]
+                        }
+                    ],
+                    "nota": "Alternativas v├ílidas al momento de evaluar; requieren revalidaci├│n."
+                }
+            },
+            {
+                "encuentro_id": 4,
+                "estado": "asignado",
+                "detalle": {
+                    "evaluadas": 104,
+                    "validas": 61,
+                    "conflictos": {
+                        "RN-02": 4,
+                        "RN-07": 39
+                    },
+                    "seleccion": {
+                        "encuentro_id": 4,
+                        "aula_id": 4,
+                        "dia": 4,
+                        "inicio": "10:00",
+                        "fin": "12:00",
+                        "puntuacion": 0.86,
+                        "criterios": [
+                            1,
+                            1,
+                            0.8,
+                            0
+                        ]
+                    },
+                    "alternativas": [
+                        {
+                            "encuentro_id": 4,
+                            "aula_id": 4,
+                            "dia": 4,
+                            "inicio": "10:30",
+                            "fin": "12:30",
+                            "puntuacion": 0.849286,
+                            "criterios": [
+                                1,
+                                0.9642857142857143,
+                                0.8,
+                                0
+                            ]
+                        },
+                        {
+                            "encuentro_id": 4,
+                            "aula_id": 4,
+                            "dia": 4,
+                            "inicio": "11:00",
+                            "fin": "13:00",
+                            "puntuacion": 0.838571,
+                            "criterios": [
+                                1,
+                                0.9285714285714286,
+                                0.8,
+                                0
+                            ]
+                        },
+                        {
+                            "encuentro_id": 4,
+                            "aula_id": 4,
+                            "dia": 4,
+                            "inicio": "11:30",
+                            "fin": "13:30",
+                            "puntuacion": 0.827857,
+                            "criterios": [
+                                1,
+                                0.8928571428571429,
+                                0.8,
+                                0
+                            ]
+                        },
+                        {
+                            "encuentro_id": 4,
+                            "aula_id": 4,
+                            "dia": 4,
+                            "inicio": "12:00",
+                            "fin": "14:00",
+                            "puntuacion": 0.817143,
+                            "criterios": [
+                                1,
+                                0.8571428571428572,
+                                0.8,
+                                0
+                            ]
+                        },
+                        {
+                            "encuentro_id": 4,
+                            "aula_id": 4,
+                            "dia": 4,
+                            "inicio": "12:30",
+                            "fin": "14:30",
+                            "puntuacion": 0.806429,
+                            "criterios": [
+                                1,
+                                0.8214285714285714,
+                                0.8,
+                                0
+                            ]
+                        }
+                    ],
+                    "nota": "Alternativas v├ílidas al momento de evaluar; requieren revalidaci├│n."
+                }
+            },
+            {
+                "encuentro_id": 19,
+                "estado": "asignado",
+                "detalle": {
+                    "evaluadas": 104,
+                    "validas": 57,
+                    "conflictos": {
+                        "RN-02": 8,
+                        "RN-07": 39
+                    },
+                    "seleccion": {
+                        "encuentro_id": 19,
+                        "aula_id": 1,
+                        "dia": 4,
+                        "inicio": "12:00",
+                        "fin": "14:00",
+                        "puntuacion": 0.877143,
+                        "criterios": [
+                            1,
+                            0.8571428571428572,
+                            0.6,
+                            1
+                        ]
+                    },
+                    "alternativas": [
+                        {
+                            "encuentro_id": 19,
+                            "aula_id": 1,
+                            "dia": 4,
+                            "inicio": "12:30",
+                            "fin": "14:30",
+                            "puntuacion": 0.866429,
+                            "criterios": [
+                                1,
+                                0.8214285714285714,
+                                0.6,
+                                1
+                            ]
+                        },
+                        {
+                            "encuentro_id": 19,
+                            "aula_id": 2,
+                            "dia": 4,
+                            "inicio": "10:00",
+                            "fin": "12:00",
+                            "puntuacion": 0.86,
+                            "criterios": [
+                                1,
+                                1,
+                                0.3,
+                                1
+                            ]
+                        },
+                        {
+                            "encuentro_id": 19,
+                            "aula_id": 1,
+                            "dia": 4,
+                            "inicio": "13:00",
+                            "fin": "15:00",
+                            "puntuacion": 0.855714,
+                            "criterios": [
+                                1,
+                                0.7857142857142857,
+                                0.6,
+                                1
+                            ]
+                        },
+                        {
+                            "encuentro_id": 19,
+                            "aula_id": 2,
+                            "dia": 4,
+                            "inicio": "10:30",
+                            "fin": "12:30",
+                            "puntuacion": 0.849286,
+                            "criterios": [
+                                1,
+                                0.9642857142857143,
+                                0.3,
+                                1
+                            ]
+                        },
+                        {
+                            "encuentro_id": 19,
+                            "aula_id": 1,
+                            "dia": 4,
+                            "inicio": "13:30",
+                            "fin": "15:30",
+                            "puntuacion": 0.845,
+                            "criterios": [
+                                1,
+                                0.75,
+                                0.6,
+                                1
+                            ]
+                        }
+                    ],
+                    "nota": "Alternativas v├ílidas al momento de evaluar; requieren revalidaci├│n."
+                }
+            },
+            {
+                "encuentro_id": 2,
+                "estado": "asignado",
+                "detalle": {
+                    "evaluadas": 104,
+                    "validas": 65,
+                    "conflictos": {
+                        "RN-07": 39,
+                        "RN-02": 4
+                    },
+                    "seleccion": {
+                        "encuentro_id": 2,
+                        "aula_id": 1,
+                        "dia": 2,
+                        "inicio": "10:00",
+                        "fin": "12:00",
+                        "puntuacion": 0.91,
+                        "criterios": [
+                            1,
+                            1,
+                            0.55,
+                            1
+                        ]
+                    },
+                    "alternativas": [
+                        {
+                            "encuentro_id": 2,
+                            "aula_id": 1,
+                            "dia": 2,
+                            "inicio": "10:30",
+                            "fin": "12:30",
+                            "puntuacion": 0.899286,
+                            "criterios": [
+                                1,
+                                0.9642857142857143,
+                                0.55,
+                                1
+                            ]
+                        },
+                        {
+                            "encuentro_id": 2,
+                            "aula_id": 1,
+                            "dia": 2,
+                            "inicio": "11:00",
+                            "fin": "13:00",
+                            "puntuacion": 0.888571,
+                            "criterios": [
+                                1,
+                                0.9285714285714286,
+                                0.55,
+                                1
+                            ]
+                        },
+                        {
+                            "encuentro_id": 2,
+                            "aula_id": 1,
+                            "dia": 2,
+                            "inicio": "11:30",
+                            "fin": "13:30",
+                            "puntuacion": 0.877857,
+                            "criterios": [
+                                1,
+                                0.8928571428571429,
+                                0.55,
+                                1
+                            ]
+                        },
+                        {
+                            "encuentro_id": 2,
+                            "aula_id": 1,
+                            "dia": 2,
+                            "inicio": "12:00",
+                            "fin": "14:00",
+                            "puntuacion": 0.867143,
+                            "criterios": [
+                                1,
+                                0.8571428571428572,
+                                0.55,
+                                1
+                            ]
+                        },
+                        {
+                            "encuentro_id": 2,
+                            "aula_id": 1,
+                            "dia": 2,
+                            "inicio": "12:30",
+                            "fin": "14:30",
+                            "puntuacion": 0.856429,
+                            "criterios": [
+                                1,
+                                0.8214285714285714,
+                                0.55,
+                                1
+                            ]
+                        }
+                    ],
+                    "nota": "Alternativas v├ílidas al momento de evaluar; requieren revalidaci├│n."
+                }
+            },
+            {
+                "encuentro_id": 17,
+                "estado": "asignado",
+                "detalle": {
+                    "evaluadas": 104,
+                    "validas": 61,
+                    "conflictos": {
+                        "RN-02": 8,
+                        "RN-07": 39
+                    },
+                    "seleccion": {
+                        "encuentro_id": 17,
+                        "aula_id": 1,
+                        "dia": 2,
+                        "inicio": "12:00",
+                        "fin": "14:00",
+                        "puntuacion": 0.867143,
+                        "criterios": [
+                            1,
+                            0.8571428571428572,
+                            0.55,
+                            1
+                        ]
+                    },
+                    "alternativas": [
+                        {
+                            "encuentro_id": 17,
+                            "aula_id": 1,
+                            "dia": 2,
+                            "inicio": "12:30",
+                            "fin": "14:30",
+                            "puntuacion": 0.856429,
+                            "criterios": [
+                                1,
+                                0.8214285714285714,
+                                0.55,
+                                1
+                            ]
+                        },
+                        {
+                            "encuentro_id": 17,
+                            "aula_id": 2,
+                            "dia": 2,
+                            "inicio": "10:00",
+                            "fin": "12:00",
+                            "puntuacion": 0.855,
+                            "criterios": [
+                                1,
+                                1,
+                                0.275,
+                                1
+                            ]
+                        },
+                        {
+                            "encuentro_id": 17,
+                            "aula_id": 1,
+                            "dia": 2,
+                            "inicio": "13:00",
+                            "fin": "15:00",
+                            "puntuacion": 0.845714,
+                            "criterios": [
+                                1,
+                                0.7857142857142857,
+                                0.55,
+                                1
+                            ]
+                        },
+                        {
+                            "encuentro_id": 17,
+                            "aula_id": 2,
+                            "dia": 2,
+                            "inicio": "10:30",
+                            "fin": "12:30",
+                            "puntuacion": 0.844286,
+                            "criterios": [
+                                1,
+                                0.9642857142857143,
+                                0.275,
+                                1
+                            ]
+                        },
+                        {
+                            "encuentro_id": 17,
+                            "aula_id": 1,
+                            "dia": 2,
+                            "inicio": "13:30",
+                            "fin": "15:30",
+                            "puntuacion": 0.835,
+                            "criterios": [
+                                1,
+                                0.75,
+                                0.55,
+                                1
+                            ]
+                        }
+                    ],
+                    "nota": "Alternativas v├ílidas al momento de evaluar; requieren revalidaci├│n."
+                }
+            },
+            {
+                "encuentro_id": 22,
+                "estado": "asignado",
+                "detalle": {
+                    "evaluadas": 104,
+                    "validas": 41,
+                    "conflictos": {
+                        "RN-02": 12,
+                        "RN-03": 32,
+                        "RN-04": 32,
+                        "RN-07": 39
+                    },
+                    "seleccion": {
+                        "encuentro_id": 22,
+                        "aula_id": 1,
+                        "dia": 2,
+                        "inicio": "14:00",
+                        "fin": "16:00",
+                        "puntuacion": 0.824286,
+                        "criterios": [
+                            1,
+                            0.7142857142857143,
+                            0.55,
+                            1
+                        ]
+                    },
+                    "alternativas": [
+                        {
+                            "encuentro_id": 22,
+                            "aula_id": 1,
+                            "dia": 2,
+                            "inicio": "14:30",
+                            "fin": "16:30",
+                            "puntuacion": 0.813571,
+                            "criterios": [
+                                1,
+                                0.6785714285714286,
+                                0.55,
+                                1
+                            ]
+                        },
+                        {
+                            "encuentro_id": 22,
+                            "aula_id": 2,
+                            "dia": 2,
+                            "inicio": "12:00",
+                            "fin": "14:00",
+                            "puntuacion": 0.812143,
+                            "criterios": [
+                                1,
+                                0.8571428571428572,
+                                0.275,
+                                1
+                            ]
+                        },
+                        {
+                            "encuentro_id": 22,
+                            "aula_id": 1,
+                            "dia": 2,
+                            "inicio": "15:00",
+                            "fin": "17:00",
+                            "puntuacion": 0.802857,
+                            "criterios": [
+                                1,
+                                0.6428571428571428,
+                                0.55,
+                                1
+                            ]
+                        },
+                        {
+                            "encuentro_id": 22,
+                            "aula_id": 2,
+                            "dia": 2,
+                            "inicio": "12:30",
+                            "fin": "14:30",
+                            "puntuacion": 0.801429,
+                            "criterios": [
+                                1,
+                                0.8214285714285714,
+                                0.275,
+                                1
+                            ]
+                        },
+                        {
+                            "encuentro_id": 22,
+                            "aula_id": 1,
+                            "dia": 2,
+                            "inicio": "15:30",
+                            "fin": "17:30",
+                            "puntuacion": 0.792143,
+                            "criterios": [
+                                1,
+                                0.6071428571428572,
+                                0.55,
+                                1
+                            ]
+                        }
+                    ],
+                    "nota": "Alternativas v├ílidas al momento de evaluar; requieren revalidaci├│n."
+                }
+            },
+            {
+                "encuentro_id": 16,
+                "estado": "asignado",
+                "detalle": {
+                    "evaluadas": 104,
+                    "validas": 61,
+                    "conflictos": {
+                        "RN-02": 8,
+                        "RN-07": 39
+                    },
+                    "seleccion": {
+                        "encuentro_id": 16,
+                        "aula_id": 4,
+                        "dia": 1,
+                        "inicio": "10:00",
+                        "fin": "12:00",
+                        "puntuacion": 0.84,
+                        "criterios": [
+                            1,
+                            1,
+                            0.7,
+                            0
+                        ]
+                    },
+                    "alternativas": [
+                        {
+                            "encuentro_id": 16,
+                            "aula_id": 4,
+                            "dia": 1,
+                            "inicio": "10:30",
+                            "fin": "12:30",
+                            "puntuacion": 0.829286,
+                            "criterios": [
+                                1,
+                                0.9642857142857143,
+                                0.7,
+                                0
+                            ]
+                        },
+                        {
+                            "encuentro_id": 16,
+                            "aula_id": 4,
+                            "dia": 1,
+                            "inicio": "11:00",
+                            "fin": "13:00",
+                            "puntuacion": 0.818571,
+                            "criterios": [
+                                1,
+                                0.9285714285714286,
+                                0.7,
+                                0
+                            ]
+                        },
+                        {
+                            "encuentro_id": 16,
+                            "aula_id": 4,
+                            "dia": 1,
+                            "inicio": "11:30",
+                            "fin": "13:30",
+                            "puntuacion": 0.807857,
+                            "criterios": [
+                                1,
+                                0.8928571428571429,
+                                0.7,
+                                0
+                            ]
+                        },
+                        {
+                            "encuentro_id": 16,
+                            "aula_id": 4,
+                            "dia": 1,
+                            "inicio": "12:00",
+                            "fin": "14:00",
+                            "puntuacion": 0.797143,
+                            "criterios": [
+                                1,
+                                0.8571428571428572,
+                                0.7,
+                                0
+                            ]
+                        },
+                        {
+                            "encuentro_id": 16,
+                            "aula_id": 4,
+                            "dia": 1,
+                            "inicio": "12:30",
+                            "fin": "14:30",
+                            "puntuacion": 0.786429,
+                            "criterios": [
+                                1,
+                                0.8214285714285714,
+                                0.7,
+                                0
+                            ]
+                        }
+                    ],
+                    "nota": "Alternativas v├ílidas al momento de evaluar; requieren revalidaci├│n."
+                }
+            },
+            {
+                "encuentro_id": 12,
+                "estado": "asignado",
+                "detalle": {
+                    "evaluadas": 8,
+                    "validas": 4,
+                    "conflictos": {
+                        "RN-07": 3,
+                        "RN-01": 2
+                    },
+                    "seleccion": {
+                        "encuentro_id": 12,
+                        "aula_id": 1,
+                        "dia": 2,
+                        "inicio": "08:00",
+                        "fin": "10:00",
+                        "puntuacion": 0.76,
+                        "criterios": [
+                            0.5,
+                            1,
+                            0.8,
+                            1
+                        ]
+                    },
+                    "alternativas": [
+                        {
+                            "encuentro_id": 12,
+                            "aula_id": 2,
+                            "dia": 2,
+                            "inicio": "08:00",
+                            "fin": "10:00",
+                            "puntuacion": 0.68,
+                            "criterios": [
+                                0.5,
+                                1,
+                                0.4,
+                                1
+                            ]
+                        },
+                        {
+                            "encuentro_id": 12,
+                            "aula_id": 7,
+                            "dia": 2,
+                            "inicio": "08:00",
+                            "fin": "10:00",
+                            "puntuacion": 0.642222,
+                            "criterios": [
+                                0.5,
+                                1,
+                                0.7111111111111111,
+                                0
+                            ]
+                        },
+                        {
+                            "encuentro_id": 12,
+                            "aula_id": 6,
+                            "dia": 2,
+                            "inicio": "08:00",
+                            "fin": "10:00",
+                            "puntuacion": 0.606667,
+                            "criterios": [
+                                0.5,
+                                1,
+                                0.5333333333333333,
+                                0
+                            ]
+                        }
+                    ],
+                    "nota": "Alternativas v├ílidas al momento de evaluar; requieren revalidaci├│n."
+                }
+            },
+            {
+                "encuentro_id": 6,
+                "estado": "asignado",
+                "detalle": {
+                    "evaluadas": 8,
+                    "validas": 5,
+                    "conflictos": {
+                        "RN-07": 3,
+                        "RN-02": 1
+                    },
+                    "seleccion": {
+                        "encuentro_id": 6,
+                        "aula_id": 1,
+                        "dia": 1,
+                        "inicio": "08:00",
+                        "fin": "10:00",
+                        "puntuacion": 0.93,
+                        "criterios": [
+                            1,
+                            1,
+                            0.65,
+                            1
+                        ]
+                    },
+                    "alternativas": [
+                        {
+                            "encuentro_id": 6,
+                            "aula_id": 2,
+                            "dia": 1,
+                            "inicio": "08:00",
+                            "fin": "10:00",
+                            "puntuacion": 0.865,
+                            "criterios": [
+                                1,
+                                1,
+                                0.325,
+                                1
+                            ]
+                        },
+                        {
+                            "encuentro_id": 6,
+                            "aula_id": 4,
+                            "dia": 1,
+                            "inicio": "08:00",
+                            "fin": "10:00",
+                            "puntuacion": 0.473333,
+                            "criterios": [
+                                0,
+                                1,
+                                0.8666666666666667,
+                                0
+                            ]
+                        },
+                        {
+                            "encuentro_id": 6,
+                            "aula_id": 7,
+                            "dia": 1,
+                            "inicio": "08:00",
+                            "fin": "10:00",
+                            "puntuacion": 0.415556,
+                            "criterios": [
+                                0,
+                                1,
+                                0.5777777777777777,
+                                0
+                            ]
+                        },
+                        {
+                            "encuentro_id": 6,
+                            "aula_id": 6,
+                            "dia": 1,
+                            "inicio": "08:00",
+                            "fin": "10:00",
+                            "puntuacion": 0.386667,
+                            "criterios": [
+                                0,
+                                1,
+                                0.43333333333333335,
+                                0
+                            ]
+                        }
+                    ],
+                    "nota": "Alternativas v├ílidas al momento de evaluar; requieren revalidaci├│n."
+                }
+            },
+            {
+                "encuentro_id": 18,
+                "estado": "asignado",
+                "detalle": {
+                    "evaluadas": 8,
+                    "validas": 5,
+                    "conflictos": {
+                        "RN-07": 3,
+                        "RN-02": 1
+                    },
+                    "seleccion": {
+                        "encuentro_id": 18,
+                        "aula_id": 1,
+                        "dia": 3,
+                        "inicio": "08:00",
+                        "fin": "10:00",
+                        "puntuacion": 0.915,
+                        "criterios": [
+                            1,
+                            1,
+                            0.575,
+                            1
+                        ]
+                    },
+                    "alternativas": [
+                        {
+                            "encuentro_id": 18,
+                            "aula_id": 2,
+                            "dia": 3,
+                            "inicio": "08:00",
+                            "fin": "10:00",
+                            "puntuacion": 0.8575,
+                            "criterios": [
+                                1,
+                                1,
+                                0.2875,
+                                1
+                            ]
+                        },
+                        {
+                            "encuentro_id": 18,
+                            "aula_id": 4,
+                            "dia": 3,
+                            "inicio": "08:00",
+                            "fin": "10:00",
+                            "puntuacion": 0.453333,
+                            "criterios": [
+                                0,
+                                1,
+                                0.7666666666666667,
+                                0
+                            ]
+                        },
+                        {
+                            "encuentro_id": 18,
+                            "aula_id": 7,
+                            "dia": 3,
+                            "inicio": "08:00",
+                            "fin": "10:00",
+                            "puntuacion": 0.402222,
+                            "criterios": [
+                                0,
+                                1,
+                                0.5111111111111111,
+                                0
+                            ]
+                        },
+                        {
+                            "encuentro_id": 18,
+                            "aula_id": 6,
+                            "dia": 3,
+                            "inicio": "08:00",
+                            "fin": "10:00",
+                            "puntuacion": 0.376667,
+                            "criterios": [
+                                0,
+                                1,
+                                0.38333333333333336,
+                                0
+                            ]
+                        }
+                    ],
+                    "nota": "Alternativas v├ílidas al momento de evaluar; requieren revalidaci├│n."
+                }
+            }
+        ],
+        "asignaciones": [
+            {
+                "encuentro_id": 3,
+                "aula_id": 5,
+                "dia": 3,
+                "inicio": "08:00",
+                "fin": "10:00",
+                "puntuacion": 0.631429,
+                "criterios": [
+                    0.5,
+                    1,
+                    0.6571428571428571,
+                    0
+                ]
+            },
+            {
+                "encuentro_id": 21,
+                "aula_id": 3,
+                "dia": 1,
+                "inicio": "08:00",
+                "fin": "10:00",
+                "puntuacion": 0.72,
+                "criterios": [
+                    0.5,
+                    1,
+                    0.6,
+                    1
+                ]
+            },
+            {
+                "encuentro_id": 15,
+                "aula_id": 5,
+                "dia": 5,
+                "inicio": "08:00",
+                "fin": "10:00",
+                "puntuacion": 0.814286,
+                "criterios": [
+                    1,
+                    1,
+                    0.5714285714285714,
+                    0
+                ]
+            },
+            {
+                "encuentro_id": 13,
+                "aula_id": 3,
+                "dia": 3,
+                "inicio": "10:00",
+                "fin": "12:00",
+                "puntuacion": 0.988571,
+                "criterios": [
+                    1,
+                    1,
+                    0.9428571428571428,
+                    1
+                ]
+            },
+            {
+                "encuentro_id": 10,
+                "aula_id": 5,
+                "dia": 5,
+                "inicio": "10:00",
+                "fin": "12:00",
+                "puntuacion": 0.671429,
+                "criterios": [
+                    0.5,
+                    1,
+                    0.8571428571428571,
+                    0
+                ]
+            },
+            {
+                "encuentro_id": 7,
+                "aula_id": 3,
+                "dia": 2,
+                "inicio": "10:00",
+                "fin": "12:00",
+                "puntuacion": 0.954286,
+                "criterios": [
+                    1,
+                    1,
+                    0.7714285714285715,
+                    1
+                ]
+            },
+            {
+                "encuentro_id": 1,
+                "aula_id": 3,
+                "dia": 1,
+                "inicio": "10:00",
+                "fin": "12:00",
+                "puntuacion": 0.92,
+                "criterios": [
+                    1,
+                    1,
+                    0.6,
+                    1
+                ]
+            },
+            {
+                "encuentro_id": 20,
+                "aula_id": 2,
+                "dia": 5,
+                "inicio": "10:00",
+                "fin": "12:00",
+                "puntuacion": 0.7875,
+                "criterios": [
+                    0.5,
+                    1,
+                    0.9375,
+                    1
+                ]
+            },
+            {
+                "encuentro_id": 5,
+                "aula_id": 2,
+                "dia": 5,
+                "inicio": "12:00",
+                "fin": "14:00",
+                "puntuacion": 0.732143,
+                "criterios": [
+                    0.5,
+                    0.8571428571428572,
+                    0.875,
+                    1
+                ]
+            },
+            {
+                "encuentro_id": 9,
+                "aula_id": 4,
+                "dia": 4,
+                "inicio": "08:00",
+                "fin": "10:00",
+                "puntuacion": 0.893333,
+                "criterios": [
+                    1,
+                    1,
+                    0.9666666666666667,
+                    0
+                ]
+            },
+            {
+                "encuentro_id": 14,
+                "aula_id": 1,
+                "dia": 4,
+                "inicio": "10:00",
+                "fin": "12:00",
+                "puntuacion": 0.97,
+                "criterios": [
+                    1,
+                    1,
+                    0.85,
+                    1
+                ]
+            },
+            {
+                "encuentro_id": 11,
+                "aula_id": 1,
+                "dia": 1,
+                "inicio": "10:00",
+                "fin": "12:00",
+                "puntuacion": 0.955,
+                "criterios": [
+                    1,
+                    1,
+                    0.775,
+                    1
+                ]
+            },
+            {
+                "encuentro_id": 8,
+                "aula_id": 1,
+                "dia": 3,
+                "inicio": "10:00",
+                "fin": "12:00",
+                "puntuacion": 0.94,
+                "criterios": [
+                    1,
+                    1,
+                    0.7,
+                    1
+                ]
+            },
+            {
+                "encuentro_id": 4,
+                "aula_id": 4,
+                "dia": 4,
+                "inicio": "10:00",
+                "fin": "12:00",
+                "puntuacion": 0.86,
+                "criterios": [
+                    1,
+                    1,
+                    0.8,
+                    0
+                ]
+            },
+            {
+                "encuentro_id": 19,
+                "aula_id": 1,
+                "dia": 4,
+                "inicio": "12:00",
+                "fin": "14:00",
+                "puntuacion": 0.877143,
+                "criterios": [
+                    1,
+                    0.8571428571428572,
+                    0.6,
+                    1
+                ]
+            },
+            {
+                "encuentro_id": 2,
+                "aula_id": 1,
+                "dia": 2,
+                "inicio": "10:00",
+                "fin": "12:00",
+                "puntuacion": 0.91,
+                "criterios": [
+                    1,
+                    1,
+                    0.55,
+                    1
+                ]
+            },
+            {
+                "encuentro_id": 17,
+                "aula_id": 1,
+                "dia": 2,
+                "inicio": "12:00",
+                "fin": "14:00",
+                "puntuacion": 0.867143,
+                "criterios": [
+                    1,
+                    0.8571428571428572,
+                    0.55,
+                    1
+                ]
+            },
+            {
+                "encuentro_id": 22,
+                "aula_id": 1,
+                "dia": 2,
+                "inicio": "14:00",
+                "fin": "16:00",
+                "puntuacion": 0.824286,
+                "criterios": [
+                    1,
+                    0.7142857142857143,
+                    0.55,
+                    1
+                ]
+            },
+            {
+                "encuentro_id": 16,
+                "aula_id": 4,
+                "dia": 1,
+                "inicio": "10:00",
+                "fin": "12:00",
+                "puntuacion": 0.84,
+                "criterios": [
+                    1,
+                    1,
+                    0.7,
+                    0
+                ]
+            },
+            {
+                "encuentro_id": 12,
+                "aula_id": 1,
+                "dia": 2,
+                "inicio": "08:00",
+                "fin": "10:00",
+                "puntuacion": 0.76,
+                "criterios": [
+                    0.5,
+                    1,
+                    0.8,
+                    1
+                ]
+            },
+            {
+                "encuentro_id": 6,
+                "aula_id": 1,
+                "dia": 1,
+                "inicio": "08:00",
+                "fin": "10:00",
+                "puntuacion": 0.93,
+                "criterios": [
+                    1,
+                    1,
+                    0.65,
+                    1
+                ]
+            },
+            {
+                "encuentro_id": 18,
+                "aula_id": 1,
+                "dia": 3,
+                "inicio": "08:00",
+                "fin": "10:00",
+                "puntuacion": 0.915,
+                "criterios": [
+                    1,
+                    1,
+                    0.575,
+                    1
+                ]
+            }
+        ]
+    }
+}
