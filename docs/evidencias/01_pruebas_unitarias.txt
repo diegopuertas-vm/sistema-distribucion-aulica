@@ -1,0 +1,29 @@
+OK: válida
+OK: RN-01
+OK: RN-07
+OK: LOCALIDAD
+OK: RN-06 cantidad
+OK: horarios_edificios
+OK: disponibilidades_aulas
+OK: disponibilidades_docentes
+OK: encuentro_franjas
+OK: RN-02
+OK: RN-03
+OK: RN-04
+OK: intervalos contiguos
+OK: bloqueo recurrente
+OK: bloqueo fuera del per├¡odo
+OK: duración
+OK: grilla
+OK: día
+OK: fijo exacto
+OK: duplicado
+OK: exclusión propia
+OK: motor: asignación válida
+OK: motor: determinismo
+OK: motor: capacidad
+OK: motor: sin duplicar candidatos
+OK: motor: dos encuentros sin conflicto
+OK: motor: conserva aprobadas
+OK: motor: fijo incompatible
+OK: motor: ponderación neutral
